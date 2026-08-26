@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="planner_primary">#82B8FF</color>
+    <color name="planner_on_primary">#002B57</color>
+    <color name="planner_primary_container">#0A3A70</color>
+    <color name="planner_on_primary_container">#D6E7FF</color>
+    <color name="planner_secondary">#74B5FF</color>
+    <color name="planner_on_secondary">#002C52</color>
+    <color name="planner_secondary_container">#123B63</color>
+    <color name="planner_on_secondary_container">#D5E8FF</color>
+    <color name="planner_accent">#4DD8F0</color>
+    <color name="planner_on_accent">#002F38</color>
+    <color name="planner_background">#05070B</color>
+    <color name="planner_surface">#0B0E14</color>
+    <color name="planner_surface_soft">#111A26</color>
+    <color name="planner_on_surface">#E8ECF3</color>
+    <color name="planner_on_surface_muted">#B9C3D0</color>
+    <color name="planner_outline">#526176</color>
+    <color name="planner_toolbar">#020A18</color>
+    <color name="planner_error">#FFB4AB</color>
+    <color name="section_blue_1">#071A3D</color>
+    <color name="section_blue_2">#0A2A66</color>
+    <color name="section_blue_3">#0D47A1</color>
+    <color name="section_blue_4">#1565C0</color>
+    <color name="subject_blue_1">#0A234B</color>
+    <color name="subject_blue_2">#0A356F</color>
+    <color name="subject_blue_3">#0D47A1</color>
+    <color name="subject_blue_4">#145DB0</color>
+</resources>

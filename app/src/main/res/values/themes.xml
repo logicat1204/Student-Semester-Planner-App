@@ -1,0 +1,31 @@
+<resources>
+    <style name="Base.Theme.SemestralStudentPlanner" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/planner_primary</item>
+        <item name="colorOnPrimary">@color/planner_on_primary</item>
+        <item name="colorPrimaryContainer">@color/planner_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/planner_on_primary_container</item>
+        <item name="colorSecondary">@color/planner_secondary</item>
+        <item name="colorOnSecondary">@color/planner_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/planner_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/planner_on_secondary_container</item>
+        <item name="colorTertiary">@color/planner_accent</item>
+        <item name="colorOnTertiary">@color/planner_on_accent</item>
+        <item name="colorSurface">@color/planner_surface</item>
+        <item name="colorOnSurface">@color/planner_on_surface</item>
+        <item name="colorSurfaceVariant">@color/planner_surface_soft</item>
+        <item name="colorOnSurfaceVariant">@color/planner_on_surface_muted</item>
+        <item name="colorOutline">@color/planner_outline</item>
+        <item name="colorOutlineVariant">@color/planner_outline</item>
+        <item name="colorSurfaceContainerLow">@color/planner_surface</item>
+        <item name="colorError">@color/planner_error</item>
+        <item name="android:colorAccent">@color/planner_primary</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:windowBackground">@color/planner_background</item>
+        <item name="android:statusBarColor">@color/planner_toolbar</item>
+        <item name="android:navigationBarColor">@color/planner_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:actionMenuTextColor">@color/white</item>
+    </style>
+
+    <style name="Theme.SemestralStudentPlanner" parent="Base.Theme.SemestralStudentPlanner" />
+</resources>
