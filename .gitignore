@@ -1,6 +1,9 @@
 *.iml
 .gradle
 /local.properties
+/local-sdk/
+/.build-home/
+/app/debug.keystore
 /.idea/caches
 /.idea/libraries
 /.idea/modules.xml

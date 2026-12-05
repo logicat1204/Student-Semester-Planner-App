@@ -11,6 +11,9 @@ data class Semester(
 ) {
     val code: String
         get() = String.format("%02d/%02d", term, year % 100)
+
+    val chronologicalIndex: Int
+        get() = year * 2 + term
 }
 
 data class ClassSchedule(
@@ -52,7 +55,8 @@ data class Exam(
     var name: String,
     var description: String = "",
     var topicId: String = "",
-    var dateTime: Long
+    var dateTime: Long,
+    var grade: String = ""
 )
 
 data class GalleryPhoto(

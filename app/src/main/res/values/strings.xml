@@ -2,4 +2,13 @@
     <string name="app_name">Planificador semestral</string>
     <string name="archived_subjects">Materias finalizadas</string>
     <string name="add">Agregar</string>
+    <string name="widget_name">Tu espacio de estudio</string>
+    <string name="widget_description">Resumen del semestre actual: tareas, exámenes y progreso.</string>
+    <string name="widget_eyebrow">TU ESPACIO DE ESTUDIO</string>
+    <string name="widget_semester_example">Semestre 02/26</string>
+    <string name="widget_default_career">Todo en orden, a tu ritmo.</string>
+    <string name="widget_zero">0</string>
+    <string name="widget_tasks_label">TAREAS PENDIENTES</string>
+    <string name="widget_exams_label">EXÁMENES PRÓXIMOS</string>
+    <string name="widget_progress_example">0 de 0 tareas completadas</string>
 </resources>

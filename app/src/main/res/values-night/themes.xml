@@ -21,9 +21,23 @@
         <item name="android:colorAccent">@color/planner_primary</item>
         <item name="android:fontFamily">sans-serif</item>
         <item name="android:windowBackground">@color/planner_background</item>
-        <item name="android:statusBarColor">@color/planner_toolbar</item>
+        <item name="android:statusBarColor">@color/planner_background</item>
         <item name="android:navigationBarColor">@color/planner_background</item>
         <item name="android:windowLightStatusBar">false</item>
-        <item name="android:actionMenuTextColor">@color/white</item>
+        <item name="android:actionMenuTextColor">@color/planner_on_surface</item>
+    </style>
+    <style name="Theme.SemestralStudentPlanner.Sage" parent="Base.Theme.SemestralStudentPlanner">
+        <item name="colorPrimary">@color/planner_sage</item>
+        <item name="colorOnPrimary">@color/planner_on_primary</item>
+        <item name="colorPrimaryContainer">@color/planner_sage_container</item>
+        <item name="colorSecondary">@color/planner_sage</item>
+        <item name="android:colorAccent">@color/planner_sage</item>
+    </style>
+    <style name="Theme.SemestralStudentPlanner.Violet" parent="Base.Theme.SemestralStudentPlanner">
+        <item name="colorPrimary">@color/planner_violet</item>
+        <item name="colorOnPrimary">@color/planner_on_primary</item>
+        <item name="colorPrimaryContainer">@color/planner_violet_container</item>
+        <item name="colorSecondary">@color/planner_violet</item>
+        <item name="android:colorAccent">@color/planner_violet</item>
     </style>
 </resources>

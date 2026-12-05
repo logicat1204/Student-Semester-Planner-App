@@ -6,6 +6,7 @@ import org.json.JSONObject
 import java.util.Calendar
 
 class PlannerRepository(context: Context) {
+    private val appContext = context.applicationContext
     private val preferences = context.getSharedPreferences("planner_data", Context.MODE_PRIVATE)
     val semesters: MutableList<Semester> = mutableListOf()
     private var selectedSemesterId: String? = null
@@ -28,6 +29,7 @@ class PlannerRepository(context: Context) {
             .putString("semesters", array.toString())
             .putString("selected_semester", selectedSemesterId)
             .apply()
+        runCatching { StudySpaceWidgetProvider.updateAll(appContext) }
     }
 
     fun selectSemester(id: String): Boolean {
@@ -124,7 +126,7 @@ class PlannerRepository(context: Context) {
     }
 
     private fun Exam.toJson() = JSONObject().apply {
-        put("id", id); put("name", name); put("description", description); put("topic", topicId); put("date", dateTime)
+        put("id", id); put("name", name); put("description", description); put("topic", topicId); put("date", dateTime); put("grade", grade)
     }
 
     private fun GalleryPhoto.toJson() = JSONObject().apply {
@@ -161,7 +163,7 @@ class PlannerRepository(context: Context) {
     )
 
     private fun JSONObject.toExam() = Exam(
-        optString("id"), optString("name"), optString("description"), optString("topic"), optLong("date")
+        optString("id"), optString("name"), optString("description"), optString("topic"), optLong("date"), optString("grade")
     )
 
     private fun JSONObject.toPhoto() = GalleryPhoto(
